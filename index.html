@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HUNXHO INTERIORS LTD</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      scroll-behavior:smooth;
+    }
+
+    body{
+      font-family:'Poppins', sans-serif;
+      background:#f7f7f7;
+      color:#222;
+      line-height:1.6;
+    }
+
+    a{
+      text-decoration:none;
+      color:inherit;
+    }
+
+    header{
+      width:100%;
+      min-height:100vh;
+      background:
+      linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+      url('https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1600&auto=format&fit=crop');
+      background-size:cover;
+      background-position:center;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      padding:20px;
+    }
+
+    .hero{
+      max-width:900px;
+      color:#fff;
+    }
+
+    .hero h1{
+      font-size:4rem;
+      font-weight:700;
+      margin-bottom:15px;
+      letter-spacing:2px;
+    }
+
+    .hero p{
+      font-size:1.1rem;
+      margin-bottom:30px;
+      color:#ddd;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:14px 35px;
+      background:#c8a96b;
+      color:#fff;
+      border-radius:40px;
+      font-weight:600;
+      transition:0.3s ease;
+    }
+
+    .btn:hover{
+      background:#fff;
+      color:#000;
+    }
+
+    section{
+      padding:90px 10%;
+    }
+
+    .section-title{
+      text-align:center;
+      margin-bottom:60px;
+    }
+
+    .section-title h2{
+      font-size:2.5rem;
+      color:#111;
+      margin-bottom:10px;
+    }
+
+    .section-title p{
+      color:#666;
+    }
+
+    .about{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+      gap:40px;
+      align-items:center;
+    }
+
+    .about img{
+      width:100%;
+      border-radius:20px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.1);
+    }
+
+    .about-text h3{
+      font-size:2rem;
+      margin-bottom:20px;
+      color:#111;
+    }
+
+    .about-text p{
+      margin-bottom:15px;
+      color:#555;
+    }
+
+    .services{
+      background:#fff;
+    }
+
+    .service-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:30px;
+    }
+
+    .service-card{
+      background:#f8f8f8;
+      padding:35px;
+      border-radius:18px;
+      transition:0.3s ease;
+      border:1px solid #eee;
+    }
+
+    .service-card:hover{
+      transform:translateY(-10px);
+      background:#111;
+      color:#fff;
+    }
+
+    .service-card h3{
+      margin-bottom:15px;
+      font-size:1.3rem;
+    }
+
+    .gallery-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+    }
+
+    .gallery-grid img{
+      width:100%;
+      height:300px;
+      object-fit:cover;
+      border-radius:15px;
+      transition:0.3s ease;
+    }
+
+    .gallery-grid img:hover{
+      transform:scale(1.03);
+    }
+
+    .why-us{
+      background:#111;
+      color:#fff;
+    }
+
+    .why-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:30px;
+      margin-top:40px;
+    }
+
+    .why-box{
+      background:#1b1b1b;
+      padding:30px;
+      border-radius:15px;
+    }
+
+    .why-box h4{
+      margin-bottom:10px;
+      color:#c8a96b;
+    }
+
+    .contact{
+      text-align:center;
+    }
+
+    .contact-box{
+      max-width:700px;
+      margin:auto;
+      background:#fff;
+      padding:50px;
+      border-radius:20px;
+      box-shadow:0 10px 40px rgba(0,0,0,0.08);
+    }
+
+    .contact-box h3{
+      margin-bottom:20px;
+      font-size:2rem;
+    }
+
+    .contact-box p{
+      margin-bottom:10px;
+      color:#555;
+    }
+
+    footer{
+      background:#111;
+      color:#aaa;
+      text-align:center;
+      padding:25px;
+    }
+
+    @media(max-width:768px){
+      .hero h1{
+        font-size:2.5rem;
+      }
+
+      .hero p{
+        font-size:1rem;
+      }
+
+      .section-title h2{
+        font-size:2rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <header>
+    <div class="hero">
+      <h1>HUNXHO INTERIORS LTD</h1>
+
+      <p>
+        Transforming homes, offices, and commercial spaces with
+        luxury interior decoration, modern finishing, premium furniture,
+        SPC & vinyl flooring installation, and elegant space design.
+      </p>
+
+      <a href="#contact" class="btn">Get In Touch</a>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section>
+    <div class="section-title">
+      <h2>About Us</h2>
+      <p>Creative Interior Solutions With Premium Finishing</p>
+    </div>
+
+    <div class="about">
+      <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?q=80&w=1200&auto=format&fit=crop" alt="Interior Design">
+
+      <div class="about-text">
+        <h3>Elegant Designs That Bring Spaces To Life</h3>
+
+        <p>
+          At Hunxho's Interior, we bring spaces to life with creativity,
+          style, and quality craftsmanship.
+        </p>
+
+        <p>
+          We specialize in interior decoration, SPC and vinyl flooring
+          installation, space transformation, and modern finishing designed
+          to give every home, office, or commercial space a unique and
+          elegant touch.
+        </p>
+
+        <p>
+          Our brand is built on professionalism, attention to detail,
+          customer satisfaction, and delivering premium luxury interiors
+          that reflect beauty, comfort, and functionality.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services">
+    <div class="section-title">
+      <h2>Our Services</h2>
+      <p>Modern Interior Solutions Tailored For You</p>
+    </div>
+
+    <div class="service-grid">
+
+      <div class="service-card">
+        <h3>Interior Decoration</h3>
+        <p>
+          Luxury and modern interior styling for homes,
+          apartments, offices, and commercial spaces.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <h3>SPC & Vinyl Flooring</h3>
+        <p>
+          Professional installation of premium SPC and vinyl flooring
+          with durable and elegant finishing.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <h3>Furniture Design</h3>
+        <p>
+          Stylish and custom furniture crafted to match
+          modern interior aesthetics and comfort.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <h3>Space Transformation</h3>
+        <p>
+          Complete renovation and redesign services that transform
+          ordinary spaces into luxury environments.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <h3>Wall & Ceiling Finishing</h3>
+        <p>
+          Contemporary wall designs, POP ceiling installations,
+          lighting integration, and decorative finishing.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <h3>Office Interior Setup</h3>
+        <p>
+          Professional workspace planning and interior setup
+          for productivity, comfort, and elegance.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section>
+    <div class="section-title">
+      <h2>Interior Inspirations</h2>
+      <p>Modern Luxury Spaces & Elegant Home Concepts</p>
+    </div>
+
+    <div class="gallery-grid">
+      <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1200&auto=format&fit=crop" alt="">
+      <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=1200&auto=format&fit=crop" alt="">
+      <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1200&auto=format&fit=crop" alt="">
+      <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?q=80&w=1200&auto=format&fit=crop" alt="">
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="why-us">
+    <div class="section-title">
+      <h2 style="color:white;">Why Choose Us</h2>
+      <p style="color:#ccc;">
+        We Deliver Style, Comfort & Professionalism
+      </p>
+    </div>
+
+    <div class="why-grid">
+
+      <div class="why-box">
+        <h4>Premium Quality</h4>
+        <p>
+          We use high-quality materials and modern finishing techniques
+          for long-lasting elegance.
+        </p>
+      </div>
+
+      <div class="why-box">
+        <h4>Creative Designs</h4>
+        <p>
+          Every project is uniquely designed to match your vision,
+          lifestyle, and space requirements.
+        </p>
+      </div>
+
+      <div class="why-box">
+        <h4>Professional Team</h4>
+        <p>
+          Skilled interior specialists with attention to detail,
+          precision, and customer satisfaction.
+        </p>
+      </div>
+
+      <div class="why-box">
+        <h4>Affordable Luxury</h4>
+        <p>
+          Elegant and modern interiors delivered with professionalism
+          at competitive pricing.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+
+    <div class="contact-box">
+      <h3>Contact HUNXHO INTERIORS LTD</h3>
+
+      <p>
+        Ready to transform your home, office, or commercial space?
+      </p>
+
+      <p><strong>Email:</strong></p>
+
+      <p>
+        hunxhointeriordecorenterprise@gmail.com
+      </p>
+
+      <br>
+
+      <a href="mailto:hunxhointeriordecorenterprise@gmail.com" class="btn">
+        Send Email
+      </a>
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 HUNXHO INTERIORS LTD — Modern Interior Design & Luxury Finishing
+  </footer>
+
+</body>
+</html>
